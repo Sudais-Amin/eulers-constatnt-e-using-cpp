@@ -1,0 +1,20 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+
+int n;
+cout<< "Enter the range of e-eulers constant "<<endl;
+cin>>n;
+cout<<"*********************************************"<<endl;
+double fact=1.00 , e=1.00;
+for(int i=1;i<n;i++)
+{
+	fact= fact * i;
+	e=e+1.00/fact;
+}
+
+cout<<"value of e: "<<e;
+return 0;
+
+}
